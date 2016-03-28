@@ -1,0 +1,2 @@
+# Maklumat
+Program ini dikembangkan untuk memenuhi tugas akhir Semester 4 jurusan Teknik Informatika di Universitas Yudharta Pasuruan. ide pengembangan aplikasi ini terbentuk dari teman kami yang bekerja sebagai karyawan di Saygon Waterpark.
